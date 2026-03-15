@@ -1,0 +1,29 @@
+<!-- templates/result.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Your Outfit — StyleSense</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f7f7fb; font-family: 'Poppins', sans-serif; }
+    .card { border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.06); }
+    .container { padding-top: 40px; }
+  </style>
+</head>
+<body>
+  <div class="container d-flex justify-content-center">
+    <div class="col-md-7">
+      <div class="card p-4 text-center">
+        <h3 class="mb-3">Recommended Style: <span class="text-primary">{{ outfit_label }}</span></h3>
+        <div class="mb-3">
+          <img src="{{ image_url }}" alt="Recommended Outfit" class="img-fluid rounded" style="max-height:420px; object-fit:cover;">
+        </div>
+        <p class="text-muted">This recommendation is based on your quiz answers.</p>
+        <a href="{{ url_for('home') }}" class="btn btn-outline-secondary">Try Again</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
